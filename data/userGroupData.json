@@ -1,0 +1,44 @@
+{
+  "users": [],
+  "groups": [],
+  "antilink": {
+    "120363398967306931@g.us": {
+      "enabled": true,
+      "action": "delete"
+    },
+    "120363419494919435@g.us": {
+      "enabled": true,
+      "action": "delete"
+    },
+    "120363404149436689@g.us": {
+      "enabled": true,
+      "action": "delete"
+    }
+  },
+  "antibadword": {
+    "120363398967306931@g.us": {
+      "enabled": true,
+      "action": "kick"
+    }
+  },
+  "warnings": {},
+  "sudo": [],
+  "welcome": {
+    "120363398967306931@g.us": {
+      "enabled": true,
+      "message": "bienvenue",
+      "channelId": ""
+    }
+  },
+  "goodbye": {
+    "120363398967306931@g.us": {
+      "enabled": true,
+      "message": "bye",
+      "channelId": ""
+    }
+  },
+  "chatbot": {
+    "120363398967306931@g.us": true
+  },
+  "autoReaction": true
+}
